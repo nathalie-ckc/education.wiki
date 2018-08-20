@@ -1,3 +1,15 @@
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Environment](#environment)
+- [Workflow](#workflow)
+- [Markdown stuff](#markdown-stuff)
+
+<!-- /TOC -->
+
+# Note
+
+This is not a supported document.  Just some quick notes I made in case it helps, and more for my reference.
+
 # Environment
 
 VirtualBox VM with Ubuntu: https://www.lifewire.com/install-ubuntu-linux-windows-10-steps-2202108
@@ -30,4 +42,4 @@ I model everything I do after what Tracy already put in https://github.com/hyper
 
 To get the URL for the video, just right click on the YouTube video and YouTube gives you a menue with the option to copy the URL.
 
-Once I'm done populating all the content, I verify that it matches what's in the course by going through what I've pushed to my fork, on the github site itself.  Then I toggle the Atom package markdown-toc and it pops in an auto-generated table of contents for me & I make sure that it went in the right place.
+Once I'm done populating all the content, I verify that it matches what's in the course by going through what I've pushed to my fork, on the github site itself.  Then I toggle the Atom package markdown-toc and it pops in an auto-generated table of contents for me & I make sure that it went in the right place.  The TOC is set to update on save.  If markdown-toc doesn't create a TOC, I've found closing atom & re-opening the file & trying again to work.
