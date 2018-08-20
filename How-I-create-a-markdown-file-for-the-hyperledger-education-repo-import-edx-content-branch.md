@@ -21,6 +21,8 @@ For the Atom editor, I got the packages markdown-preview-enhanced and markdown-t
 
 # Workflow
 
+I make sure I have assigned the issue to myself in the hyperledger github, so no one is duplicating work.
+
 Mostly follow: https://tkuhrt.github.io/git-workflow/
 
 I prefer vim, so I set that up as my default editor for git.
