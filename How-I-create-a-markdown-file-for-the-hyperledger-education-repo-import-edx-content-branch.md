@@ -1,5 +1,6 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
+- [Note](#note)
 - [Environment](#environment)
 - [Workflow](#workflow)
 - [Markdown stuff](#markdown-stuff)
