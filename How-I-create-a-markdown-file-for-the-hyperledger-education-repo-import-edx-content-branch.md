@@ -15,9 +15,14 @@ I prefer vim, so I set that up as my default editor for git.
 At the point where I create a branch for my work in my fork, I call it something like edx-issue##-mine. E.g. if I'm addressing issue #48, I'd call it edx-issue48-mine.  I make all the little commits that I please (git add <files>, git commit -s -m "commit message") & push them to my fork. (git push origin edx-issue48-mine)
 
 When my branch is all done & I'm ready to submit it, I squash everything on a clean branch:
-git checkout edx-issue48-mine
-git checkout -b edx-issue48
+* git checkout edx-issue48-mine
+* git checkout -b edx-issue48
+* git fetch upstream
+  * Then I do "pick" for the first commit and "squash" for all the rest, :wq
+  * Then in the squashed commit message, I give a nice clean summary and make sure my sign-off is in. Note that the first line's first N characters become the title (vim highlights that portion in yellow), so give it a nice title before diving into the details.
+* git push origin edx-issue48
 
+Then I compare in github against the hyperledger import-edx-content branch & make the pull request using my edx-issue48 branch.
 
 # Markdown stuff
 
